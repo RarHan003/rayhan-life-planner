@@ -1,0 +1,8 @@
+{
+  "name": "rayhan-life-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A luxury digital life planner that runs on your own computer",
+  "scripts": { "start": "node server.js", "ipad": "node server.js --lan" },
+  "engines": { "node": ">=18" }
+}

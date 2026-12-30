@@ -1,0 +1,43 @@
+{
+  "id": "./",
+  "name": "RayHan life planner",
+  "short_name": "RayHan",
+  "description": "Days, studies, projects and money in one calm place.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#8996a3",
+  "theme_color": "#26313d",
+  "icons": [
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Projects",
+      "url": "./#projects"
+    },
+    {
+      "name": "Studies",
+      "url": "./#studies"
+    },
+    {
+      "name": "Journal",
+      "url": "./#journal"
+    }
+  ]
+}
